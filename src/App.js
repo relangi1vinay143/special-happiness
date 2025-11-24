@@ -1,23 +1,21 @@
-import logo from './logo.svg';
 import './App.css';
-
+import EHRcomponent from './component/EHRcomponent';
+import PatientExperience from './component/PatientExperience';
+import MedicalPracticeMarketing from './component/MedicalPracticeMarketing';
+import BillingCompanies from './component2/BillingCompanies';
+import BillingandPayments from './component2/BillingandPayments';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+    <div className="components_row">
+      <EHRcomponent/>
+      <PatientExperience/>
+      <MedicalPracticeMarketing/>
+    </div>
+    <div className="components_row">
+    <BillingandPayments/>
+    <BillingCompanies/>
+    </div>
     </div>
   );
 }
